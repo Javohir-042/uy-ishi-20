@@ -1,0 +1,580 @@
+{
+	"info": {
+		"_postman_id": "7f23faac-6640-4820-9cf5-a780c39a61a0",
+		"name": "uy ishi 20",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46116029",
+		"_collection_link": "https://javohir-4734146.postman.co/workspace/Javohir's-Workspace~2422f181-7f95-4401-8e69-9a121b3983f3/collection/46116029-7f23faac-6640-4820-9cf5-a780c39a61a0?action=share&source=collection_link&creator=46116029"
+	},
+	"item": [
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"full_name\": \"Javohir Quromboyev\",\n    \"email\": \"javohirquromboyev933@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/User/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"User",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"full_name\": \"Javohir Quromboyev\",\n    \"email\": \"javohirquromboyev933@gmail.com\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/User/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"User",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"full_name\": \"Javohir Quromboyev\",\n    \"email\": \"javohirquromboyev933@gmail.com\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/User/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"User",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Patch",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"full_name\": \"Javohir Quromboyev5\",\n    \"email\": \"javohirquromboyev9335@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/User/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"User",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DELETE",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"full_name\": \"Javohir Quromboyev5\",\n    \"email\": \"javohirquromboyev9335@gmail.com\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/User/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"User",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Order",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"quantity\": 1234,\n    \"price\": 200000,\n    \"productId\": 3\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Order/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Order",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"quantity\": 1234,\n    \"price\": 200000,\n    \"productId\": 3\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Order/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Order",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"quantity\": 1234,\n    \"price\": 200000,\n    \"productId\": 3\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Order/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Order",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "patch",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"quantity\": 12345,\n    \"price\": 2000000,\n    \"productId\": 4\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Order/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Order",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Order/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Order",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Product",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Banana\",\n    \"price\": 20000,\n    \"userId\": 1\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Product/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Product",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Banana\",\n    \"price\": 20000,\n    \"userId\": 1\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Product/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Product",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Banana\",\n    \"price\": 20000,\n    \"userId\": 1\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Product/3",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Product",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Patch",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Shaptoli\",\n    \"price\": 40000,\n    \"userId\": 1\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Product/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Product",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Shaptoli\",\n    \"price\": 40000,\n    \"userId\": 1\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Product/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Product",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Category",
+			"item": [
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Clothing\",\n    \"description\": \"Kiyim-kechak, poyabzal\",\n    \"productId\": 3\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Category/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Category",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Electronics\",\n    \"description\": \"Telefon,laptop,kamera\",\n    \"productId\": 3\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Category/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Category",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "git id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Electronics\",\n    \"description\": \"Telefon,laptop,kamera\",\n    \"productId\": 3\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Category/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Category",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Books\",\n    \"description\": \"Kitoblar, o‘quv materiallari\",\n    \"productId\": 3\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/Category/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Category",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Books\",\n    \"description\": \"Kitoblar, o‘quv materiallari\",\n    \"productId\": 3\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/Category/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"Category",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
